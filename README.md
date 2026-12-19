@@ -39,4 +39,4 @@ Depoda **Settings → Pages → Build and deployment** altında kaynak olarak **
 
 ## İçerik
 
-Testin kavramsal içeriği, raporun 14. bölümünde ve "Çalışma hakkında" penceresinde yer alan hazırlayan notunda belirtilen kaynağa dayanır. Sağlık çağrışımı taşıyan belirtiler (uyku, yorgunluk gibi) bilerek soru olarak kullanılmamıştır.
+Testin kavramsal içeriği, raporun 14. bölümünde yer alan hazırlayan notunda belirtilen kaynağa dayanır. Sağlık çağrışımı taşıyan belirtiler (uyku, yorgunluk gibi) bilerek soru olarak kullanılmamıştır.

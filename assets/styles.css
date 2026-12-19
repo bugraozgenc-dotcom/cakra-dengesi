@@ -165,6 +165,7 @@ q { quotes: '“' '”' '‘' '’'; }
 }
 
 .bilgi { margin-top: 56px; }
+.bilgi:last-of-type { margin-bottom: 24px; }
 .bilgi h2 { font: 560 1.625rem/1.15 var(--serif); letter-spacing: -0.012em; margin-bottom: 8px; }
 .bilgi dl > div, .bilgi li { padding: 16px 0; border-top: 1px solid var(--cizgi); }
 .bilgi dt { font-weight: 600; margin-bottom: 4px; }
@@ -172,7 +173,9 @@ q { quotes: '“' '”' '‘' '’'; }
 .bilgi ul { list-style: none; }
 .bilgi li { color: var(--yazi); font: 400 1.0625rem/1.5 var(--serif); }
 
-.giris-alt { margin-top: 48px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 4px 20px; border-top: 1px solid var(--cizgi); }
+.giris-alt { padding: 2px 0 calc(22px + env(safe-area-inset-bottom)); display: grid; justify-items: center; gap: 2px; text-align: center; }
+.imza { font: 400 0.75rem/1.4 var(--sans); color: var(--soluk); letter-spacing: 0.005em; }
+.rapor-son .imza { margin-top: 28px; text-align: center; }
 
 .yapiskan {
   position: sticky; bottom: 0; z-index: 5; margin: auto calc(var(--kenar) * -1) 0;
@@ -468,23 +471,6 @@ q { quotes: '“' '”' '‘' '’'; }
   box-shadow: 0 6px 20px rgb(30 27 24 / 0.22);
 }
 
-/* ───────── hakkında penceresi ───────── */
-dialog {
-  width: min(560px, 100% - 24px); max-height: min(86dvh, 720px); padding: 0; border: 1px solid var(--cizgi);
-  border-radius: 18px; background: var(--zemin); color: var(--yazi); overflow: auto;
-}
-dialog::backdrop { background: rgb(10 9 8 / 0.62); }
-.pencere { padding: 22px 22px 20px; }
-.pencere-ust { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.pencere h2 { font: 560 1.625rem/1.15 var(--serif); letter-spacing: -0.012em; }
-.pencere p { margin-top: 14px; color: var(--soluk); line-height: 1.55; }
-.pencere details { margin-top: 20px; border-top: 1px solid var(--cizgi); padding-top: 6px; }
-.pencere summary { cursor: pointer; padding: 12px 0; font-weight: 600; min-height: 44px; }
-.pencere details p { margin-top: 4px; color: var(--yazi); }
-.pencere details .not { margin-top: 12px !important; }
-.pencere .kaynak-not { font: 400 1rem/1.55 var(--serif); }
-.pencere .dugme { margin-top: 22px; }
-
 noscript p { max-width: 640px; margin: 24px auto; padding: 0 var(--kenar); }
 
 @media (min-width: 720px) {
@@ -505,7 +491,7 @@ noscript p { max-width: 640px; margin: 24px auto; padding: 0 var(--kenar); }
 @media print {
   :root, body[data-tema='acik'] { --zemin: #fff; --yuzey: #fff; --cizgi: #bbb; --yazi: #111; --soluk: #444; }
   body { background: #fff; }
-  .rapor-arac, .rapor-son, .yuzen, .icindekiler, .atla, #giris, #test, #bitis, dialog { display: none !important; }
+  .rapor-arac, .rapor-son, .yuzen, .icindekiler, .atla, #giris, #test, #bitis { display: none !important; }
   .rapor-icerik { max-width: none; padding: 0; font-size: 10.5pt; }
   .bolum { margin-top: 22pt; padding-top: 14pt; }
   .bolum > h2, .cakra-kart h3, .pratik h3, h4 { break-after: avoid; }

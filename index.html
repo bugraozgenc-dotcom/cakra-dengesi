@@ -29,7 +29,6 @@
     <section id="giris" class="giris">
       <header class="ust">
         <span class="marka">Çakra Dengesi</span>
-        <button type="button" class="metin-dugme" data-ac="hakkinda">Çalışma hakkında</button>
       </header>
 
       <div class="kahraman">
@@ -84,11 +83,6 @@
         </ul>
       </section>
 
-      <footer class="giris-alt">
-        <button type="button" class="metin-dugme" data-ac="hakkinda">Çalışma hakkında</button>
-        <button type="button" class="metin-dugme" data-paylas>Testi paylaş</button>
-      </footer>
-
       <div class="yapiskan">
         <button type="button" class="dugme" id="basla">Teste başla</button>
         <p id="basla-alt">35 soru, yaklaşık 10 dakika</p>
@@ -96,6 +90,11 @@
           <button type="button" class="metin-dugme" id="bastan">Baştan başla</button>
         </div>
       </div>
+
+      <footer class="giris-alt">
+        <button type="button" class="metin-dugme" data-paylas>Testi paylaş</button>
+        <p class="imza">Site Buğrahan Özgenç tarafından oluşturulmuştur.</p>
+      </footer>
     </section>
 
     <!-- ───────── Test ───────── -->
@@ -149,28 +148,11 @@
           <button type="button" class="dugme" id="yeniden-evet">Sil ve baştan başla</button>
           <button type="button" class="dugme ikincil" id="yeniden-hayir">Vazgeç</button>
         </div>
+        <p class="imza">Site Buğrahan Özgenç tarafından oluşturulmuştur.</p>
       </div>
       <button type="button" class="yuzen" id="bolumlere" hidden>Bölümler</button>
     </section>
   </main>
-
-  <dialog id="hakkinda" aria-labelledby="hakkinda-baslik">
-    <div class="pencere">
-      <div class="pencere-ust">
-        <h2 id="hakkinda-baslik">Çalışma hakkında</h2>
-        <button type="button" class="metin-dugme" data-kapat>Kapat</button>
-      </div>
-      <p>Bu çalışma, yedi ana çakra üzerinden duygularını, düşüncelerini, ilişkilerini ve yaşam alışkanlıklarını incelemeni amaçlayan bir farkındalık testidir. Bilimsel bir ölçüm, tıbbi veya psikolojik bir değerlendirme ya da teşhis değildir.</p>
-      <p>Her cevap, bir ya da birkaç çakra için “az çalışıyor”, “çok çalışıyor” ya da “dengeli” yönünde bir işaret sayılır. Rapor bu işaretleri toplar, cevaplarını yan yana koyar ve çelişen yerleri gösterir. Yorum üreten bir yapay zekâ ya da cevaplarını okuyan bir kişi yoktur; bu yüzden rapor, karşılıklı bir görüşmenin yakalayacağı ayrıntıyı yakalayamaz.</p>
-      <p>Cevapların yalnızca bu cihazın tarayıcısında tutulur. Site hiçbir veri toplamaz, hiçbir yere göndermez.</p>
-      <details>
-        <summary>Bu çalışmayı kim hazırladı? Ticari bir amacı var mı?</summary>
-        <div id="hakkinda-kaynak"></div>
-        <p class="not">Notta bir kitabın satış bağlantısı yer alıyor. Kitabı almak ya da iletişime geçmek isteğe bağlıdır; testin soruları ve raporun sonuçları buna göre değişmez.</p>
-      </details>
-      <button type="button" class="dugme" data-kapat>Kapat</button>
-    </div>
-  </dialog>
 
   <noscript><p>Bu test, soruları göstermek ve raporu oluşturmak için JavaScript kullanır. Tarayıcında JavaScript'i açıp sayfayı yeniden yükle.</p></noscript>
 

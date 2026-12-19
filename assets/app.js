@@ -347,7 +347,7 @@
     goster('giris');
   });
 
-  /* ── yazdırma, paylaşma, hakkında ── */
+  /* ── yazdırma, paylaşma ── */
   function kopyala(metin) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       return navigator.clipboard.writeText(metin).then(function () { return true; }, function () { return false; });
@@ -374,27 +374,16 @@
     });
   }
 
-  var pencere = $('hakkinda');
-  $('hakkinda-kaynak').innerHTML = CD.kaynakNotu();
   document.addEventListener('click', function (ev) {
     var hedef = ev.target;
     while (hedef && hedef !== document) {
       if (hedef.hasAttribute) {
         if (hedef.hasAttribute('data-yazdir')) { window.print(); return; }
         if (hedef.hasAttribute('data-paylas')) { paylas(hedef); return; }
-        if (hedef.hasAttribute('data-ac')) {
-          if (pencere.showModal) pencere.showModal(); else pencere.setAttribute('open', '');
-          return;
-        }
-        if (hedef.hasAttribute('data-kapat')) {
-          if (pencere.close) pencere.close(); else pencere.removeAttribute('open');
-          return;
-        }
       }
       hedef = hedef.parentNode;
     }
   });
-  pencere.addEventListener('click', function (ev) { if (ev.target === pencere && pencere.close) pencere.close(); });
 
   /* ── tarayıcının geri tuşu ── */
   window.addEventListener('popstate', function (ev) {
